@@ -2,12 +2,11 @@
 If you want to support your own module, check out the [Documentation](https://github.com/fewieden/MMM-voice/blob/master/DEVELOPER.md) and add it to the list below.
 
 ## List of all supported modules:
-The following modules are supported by [MMM-voice](https://github.com/fewieden/MMM-voice) voice control:
+The following modules are supported by [MMM-voice](https://github.com/fewieden/MMM-voice) voice control sorted by mode ascending:
 
-- **[MMM-Fuel by fewieden](https://github.com/fewieden/MMM-Fuel)** <br> Display Gas Station prices.
-
-- **[MMM-ip by fewieden](https://github.com/fewieden/MMM-ip)** <br> Display IPv4/IPv6 Network Address.
-
-- **[MMM-NFL by fewieden](https://github.com/fewieden/MMM-NFL)** <br> Display scores of the National Football League.
-
-- **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> Display standings from European Soccer (Football) leagues.
+| Module | Author | Mode | Description |
+| --- | --- | --- | --- |
+| **[MMM-NFL](https://github.com/fewieden/MMM-NFL)** | **[fewieden](https://github.com/fewieden)** | **FOOTBALL** | Display scores of the National Football League. |
+| **[MMM-Fuel](https://github.com/fewieden/MMM-Fuel)** | **[fewieden](https://github.com/fewieden)** | **FUEL** | Display Gas Station prices. |
+| **[MMM-ip](https://github.com/fewieden/MMM-ip)** | **[fewieden](https://github.com/fewieden)** | **NETWORK** | Display IPv4/IPv6 Network Address. |
+| **[MMM-soccer](https://github.com/fewieden/MMM-soccer)** | **[fewieden](https://github.com/fewieden)** | **SOCCER** | Display standings from European Soccer (Football) leagues. |
